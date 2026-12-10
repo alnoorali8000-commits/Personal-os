@@ -1,0 +1,13 @@
+
+name: Disable old Jekyll workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  disabled:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Old workflow disabled
+        run: echo "Jekyll workflow disabled"
+        
